@@ -1,0 +1,13 @@
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\XsltTransformerTool.exe
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\XsltTransformerTool.dll
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\XsltTransformerTool.deps.json
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\XsltTransformerTool.runtimeconfig.json
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\XsltTransformerTool.pdb
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\Newtonsoft.Json.dll
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\Oracle.ManagedDataAccess.dll
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\System.DirectoryServices.Protocols.dll
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\System.Security.Cryptography.Pkcs.dll
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\mohammad.umair\source\repos\XsltTransformerTool\bin\Release\net8.0-windows\publish\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
